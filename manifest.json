@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Bilibili Edited",
+  "version": "1.0",
+  "description": "提供更多超棒功能选择！",
+  "content_scripts": [{
+    "matches": [
+      "https://www.bilibili.com/*",
+      "https://*.bilibili.com/*"
+    ],
+    "js": ["content.js"],
+    "run_at": "document_start",  
+    "world": "MAIN"             
+  }],
+  "host_permissions": [
+    "https://www.bilibili.com/*"
+  ]
+}
